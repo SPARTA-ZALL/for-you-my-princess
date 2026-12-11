@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+* { box-sizing: border-box; }
+body { margin:0; min-height:100vh; display:grid; place-items:center; padding:24px; overflow:hidden; font-family:'Nunito',Arial,sans-serif; color:#23466f; background:linear-gradient(145deg,#dff3ff,#a9dcff 55%,#eaf7ff); }
+.sky { position:fixed; inset:0; pointer-events:none; overflow:hidden; }
+.cloud { position:absolute; font-size:76px; opacity:.55; }
+.cloud-one { top:8%; left:8%; } .cloud-two { right:7%; bottom:10%; font-size:95px; }
+.sparkle { position:absolute; color:#fff; font-size:34px; animation:twinkle 2s infinite alternate; }
+.sparkle-one { top:20%; right:20%; } .sparkle-two { bottom:22%; left:17%; animation-delay:.7s; }
+.card { position:relative; z-index:1; width:min(100%,520px); padding:38px 28px; text-align:center; background:rgba(255,255,255,.88); border:2px solid rgba(255,255,255,.9); border-radius:30px; box-shadow:0 18px 55px rgba(44,112,170,.2); }
+.pony { font-size:88px; line-height:1.2; animation:bounce 2s ease-in-out infinite; }
+.tag { margin:14px 0 8px; color:#6ba4d5; letter-spacing:3px; font-size:10px; font-weight:900; }
+h1 { margin:8px 0; color:#347fbd; font-size:clamp(32px,8vw,44px); }
+.message { margin:12px 0 22px; color:#6484a4; }
+h2 { margin:0 auto; max-width:390px; font-size:21px; line-height:1.45; color:#315d87; }
+.small-message { margin:12px 0 24px; color:#7996b2; font-size:13px; }
+.buttons { min-height:58px; display:flex; justify-content:center; align-items:center; gap:14px; flex-wrap:wrap; }
+button { border:0; border-radius:999px; padding:13px 22px; font:800 14px 'Nunito',sans-serif; cursor:pointer; transition:transform .18s,box-shadow .18s; }
+button:hover { box-shadow:0 8px 18px rgba(40,100,160,.18); }
+.yes-button { color:white; background:linear-gradient(135deg,#64b5f6,#347fbd); }
+.no-button { color:#47739b; background:#e5f2fc; }
+.response { min-height:28px; margin:22px 0 0; color:#347fbd; font-weight:800; line-height:1.6; }
+.footer { margin:24px 0 0; color:#9ab4cc; font-size:11px; }
+@keyframes bounce { 0%,100% { transform:translateY(0) rotate(-3deg); } 50% { transform:translateY(-10px) rotate(3deg); } }
+@keyframes twinkle { from { opacity:.35; transform:scale(.8); } to { opacity:1; transform:scale(1.2); } }
+@media(max-width:420px) { .card { padding:30px 18px; } .pony { font-size:72px; } h2 { font-size:18px; } }
+.permintaan-maaf {
+  color: #456b91;
+  font-size: 15px;
+  line-height: 1.8;
+  text-align: center;
+  margin: 20px 5px;
+}
